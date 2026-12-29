@@ -9,9 +9,17 @@ public class Account {
 	private int balance;
 	
 	//default constructor 
-		public Account() {
-			System.out.println(this.getClass().getName() + "기본생성자 호출됨");
+	public Account() {
+		System.out.println(this.getClass().getName() + "기본생성자 호출됨");
 		}
+		
+	//생성자 중복정의(overloaded constructor)		
+	public Account(String custId, String acctId, int balance) {
+			this.custId = custId;
+			this.acctId = acctId;
+			this.balance = balance;
+		}
+
 	//getter, setter method 선언
 	public String getCustId() {
 		return custId;
