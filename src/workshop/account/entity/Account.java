@@ -1,6 +1,6 @@
 package workshop.account.entity;
 
-public class Account {
+public class Account extends Object {
 	//고객번호
 	private String custId;
 	//계좌번호 
@@ -47,9 +47,16 @@ public class Account {
 		this.balance += amount;
 	}
 	
+	//Object 부모 클래스가 상속해준 toString() 메서드를 재정의(overriding)하기
+	@Override
+	public String toString() {
+		return "Account [custId=" + custId + ", acctId=" + acctId + ", balance=" + balance + "]";
+	}
+
 	//출금
 	public void withdraw(int amount) {
 		this.balance -= amount;
 	}
-		
+	
+	
 }
