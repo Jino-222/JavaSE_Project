@@ -1,11 +1,46 @@
 package chapter6.collections;
 
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
+
+import org.omg.CORBA.portable.ValueBase;
 
 public class TestArrayList2 {
 
 	public static void main(String[] args) {
+		ArrayList oldList = new ArrayList();
+		oldList.add("Hello");
+		//java.lang.ClassCastException: java.lang.Integer cannot be cast to java.lang.String
+		//oldList.add(10); //autoboxing int => Integer
+		oldList.add("Hello");
+		
+		for(int i=0;i < oldList.size();i++) {
+			String value = (String)oldList.get(i);
+			System.out.println(value);
+		}
+		
+		System.out.println("enhanced for loop");
+		ArrayList<String> newList = new ArrayList<>();
+		newList.add("Hello");
+		//newList.add(10);
+		newList.add("World");
+		newList.add("Hello");
+		
+		System.out.println("enhanced for loop Set");
+		for (String value : mySet) {
+			System.out.println(value);
+		}
+		
+		Set<String> mySet = new HashSet<>();
+		mySet.add("Java");
+		mySet.add("Spring");
+		mySet.add("Java");
+		mySet.add("Boot");
+		
+		System.out.println(Value)
+		
 		List<String> list = new ArrayList<>();
 		addValues(list);
 		printValues(list);
